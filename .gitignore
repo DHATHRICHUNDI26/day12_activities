@@ -1,0 +1,4 @@
+.env
+# ChromaDB vector database
+chroma/
+chroma_db/

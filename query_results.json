@@ -1,0 +1,92 @@
+[
+    {
+        "query": "What is machine learning?",
+        "filter": "Introduction",
+        "results": [
+            {
+                "document": "Machine Learning\n\n",
+                "metadata": {
+                    "section": "Introduction",
+                    "source": "file1.md"
+                },
+                "distance": 0.27296173572540283
+            },
+            {
+                "document": "Supervised Learning\n\n",
+                "metadata": {
+                    "section": "Introduction",
+                    "source": "file9.md"
+                },
+                "distance": 0.3332909345626831
+            },
+            {
+                "document": "MLOps\n\n",
+                "metadata": {
+                    "section": "Introduction",
+                    "source": "file19.md"
+                },
+                "distance": 0.34527289867401123
+            }
+        ]
+    },
+    {
+        "query": "What are the applications of artificial intelligence?",
+        "filter": "Applications",
+        "results": [
+            {
+                "document": "Introduction\nArtificial intelligence allows machines to perform tasks that normally require human intelligence.\n\n",
+                "metadata": {
+                    "section": "Applications",
+                    "source": "file2.md"
+                },
+                "distance": 0.3005650043487549
+            },
+            {
+                "document": "Introduction\nGenerative AI creates new content such as text, images, and code.\n\n",
+                "metadata": {
+                    "section": "Applications",
+                    "source": "file18.md"
+                },
+                "distance": 0.35214710235595703
+            },
+            {
+                "document": "Introduction\nNeural networks are computational models inspired by the structure of the human brain.\n\n",
+                "metadata": {
+                    "section": "Applications",
+                    "source": "file8.md"
+                },
+                "distance": 0.3655054569244385
+            }
+        ]
+    },
+    {
+        "query": "How does data science work?",
+        "filter": "General",
+        "results": [
+            {
+                "document": "Applications\nThis technology is widely used in modern software systems and data-driven applications.\nIt helps organizations improve automation, efficiency, and decision-making.\n\n",
+                "metadata": {
+                    "source": "file16.md",
+                    "section": "General"
+                },
+                "distance": 0.4117050766944885
+            },
+            {
+                "document": "Applications\nThis technology is widely used in modern software systems and data-driven applications.\nIt helps organizations improve automation, efficiency, and decision-making.\n\n",
+                "metadata": {
+                    "source": "file19.md",
+                    "section": "General"
+                },
+                "distance": 0.4117050766944885
+            },
+            {
+                "document": "Applications\nThis technology is widely used in modern software systems and data-driven applications.\nIt helps organizations improve automation, efficiency, and decision-making.\n\n",
+                "metadata": {
+                    "section": "General",
+                    "source": "file4.md"
+                },
+                "distance": 0.4117050766944885
+            }
+        ]
+    }
+]

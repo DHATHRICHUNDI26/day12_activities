@@ -1,0 +1,5 @@
+REFUND vs REIMBURSEMENT
+
+Sentence 1: I requested a refund for my cancelled order.
+Sentence 2: I requested reimbursement for my cancelled order.
+Cosine Similarity: 0.8568
